@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="458" height="465" viewBox="0 -43 458 465"><title>Stepped 3D memory array</title><desc>Five bit lines cross a grid of vertical pillars through three stepped word lines. Four separate connections descend to the word lines and lower plate.</desc>
+<defs><linearGradient id="via"><stop offset="0" stop-color="#93470a"/><stop offset="0.38" stop-color="#ffd06a"/><stop offset="0.53" stop-color="#ffed9b"/><stop offset="1" stop-color="#c77812"/></linearGradient><linearGradient id="tap"><stop offset="0" stop-color="#075555"/><stop offset="0.38" stop-color="#49bfa9"/><stop offset="0.53" stop-color="#a4f4d5"/><stop offset="1" stop-color="#14736b"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="10,320 328,399.5 442,363.02 124,283.52" fill="#687f93" stroke="#687f93"/><polygon points="10,320 328,399.5 328,416.5 10,337" fill="#415569" stroke="#415569"/><polygon points="328,399.5 442,363.02 442,380.02 328,416.5" fill="#26384c" stroke="#26384c"/></g>
+<g transform="translate(128,260.36)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(160,268.36)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(192,276.36)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(224,284.36)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(256,292.36)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(98,269.96)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(130,277.96)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(162,285.96)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(194,293.96)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(226,301.96)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(68,279.56)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(100,287.56)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(132,295.56)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(164,303.56)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(196,311.56)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(38,289.16)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(70,297.16)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(102,305.16)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(134,313.16)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(166,321.16)"><path fill="url(#via)" d="M-10 0v31a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="10,270 328,349.5 442,313.02 124,233.52" fill="#a8bece" stroke="#a8bece"/><polygon points="10,270 328,349.5 328,368.5 10,289" fill="#7590a4" stroke="#7590a4"/><polygon points="328,349.5 442,313.02 442,332.02 328,368.5" fill="#475f74" stroke="#475f74"/></g>
+<g transform="translate(128,208.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(160,216.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(192,224.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(224,232.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(256,240.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(98,217.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(130,225.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(162,233.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(194,241.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(226,249.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(68,227.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(100,235.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(132,243.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(164,251.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(196,259.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(38,237.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(70,245.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(102,253.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(134,261.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(166,269.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="10,215 290,285 404,248.52 124,178.52" fill="#d77552" stroke="#d77552"/><polygon points="10,215 290,285 290,307 10,237" fill="#ab4328" stroke="#ab4328"/><polygon points="290,285 404,248.52 404,270.52 290,307" fill="#7a2c22" stroke="#7a2c22"/></g>
+<text transform="translate(73,247.75) skewY(14)" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="white">WL3</text>
+<g transform="translate(128,153.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(160,161.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(192,169.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(224,177.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(256,185.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(98,162.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(130,170.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(162,178.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(194,186.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(226,194.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(68,172.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(100,180.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(132,188.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(164,196.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(196,204.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(38,182.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(70,190.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(102,198.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(134,206.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(166,214.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="10,160 252,220.5 366,184.02 124,123.52" fill="#d77552" stroke="#d77552"/><polygon points="10,160 252,220.5 252,242.5 10,182" fill="#ab4328" stroke="#ab4328"/><polygon points="252,220.5 366,184.02 366,206.02 252,242.5" fill="#7a2c22" stroke="#7a2c22"/></g>
+<text transform="translate(73,192.75) skewY(14)" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="white">WL2</text>
+<g transform="translate(128,98.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(160,106.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(192,114.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(224,122.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(256,130.36)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(98,107.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(130,115.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(162,123.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(194,131.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(226,139.96)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(68,117.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(100,125.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(132,133.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(164,141.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(196,149.56)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(38,127.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(70,135.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(102,143.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(134,151.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(166,159.16)"><path fill="url(#via)" d="M-10 0v33a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="10,105 214,156 328,119.52 124,68.52" fill="#d77552" stroke="#d77552"/><polygon points="10,105 214,156 214,178 10,127" fill="#ab4328" stroke="#ab4328"/><polygon points="214,156 328,119.52 328,141.52 214,178" fill="#7a2c22" stroke="#7a2c22"/></g>
+<text transform="translate(73,137.75) skewY(14)" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="white">WL1</text>
+<g transform="translate(128,37.36)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(160,45.36)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(192,53.36)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(224,61.36)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(256,69.36)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(98,46.96)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(130,54.96)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(162,62.96)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(194,70.96)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(226,78.96)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(68,56.56)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(100,64.56)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(132,72.56)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(164,80.56)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(196,88.56)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(38,66.16)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(70,74.16)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(102,82.16)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(134,90.16)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(166,98.16)"><path fill="url(#via)" d="M-10 0v39a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="10,51 173,91.75 287,55.27 124,14.52" fill="#a8bece" stroke="#a8bece"/><polygon points="10,51 173,91.75 173,106.75 10,66" fill="#7590a4" stroke="#7590a4"/><polygon points="173,91.75 287,55.27 287,70.27 173,106.75" fill="#475f74" stroke="#475f74"/></g>
+<g transform="translate(128,-7.64)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(160,0.36)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(192,8.36)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(224,16.36)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(256,24.36)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(98,1.96)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(130,9.96)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(162,17.96)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(194,25.96)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(226,33.96)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(68,11.56)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(100,19.56)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(132,27.56)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(164,35.56)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(196,43.56)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(38,21.16)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(70,29.16)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(102,37.16)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(134,45.16)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g transform="translate(166,53.16)"><path fill="url(#via)" d="M-10 0v30a10 3 0 0 0 20 0V0Z"/><ellipse rx="10" ry="3" fill="#ffe791"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="11,4.53 33,10.03 155,-29.01 133,-34.51" fill="#3b6788" stroke="#3b6788"/><polygon points="11,4.53 33,10.03 33,29.03 11,23.53" fill="#214969" stroke="#214969"/><polygon points="33,10.03 155,-29.01 155,-10.01 33,29.03" fill="#102c48" stroke="#102c48"/></g>
+<text transform="translate(12,18.78) skewY(14)" font-family="Arial,sans-serif" font-size="11" textLength="20" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="white">BL1</text>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="43,12.53 65,18.03 187,-21.01 165,-26.51" fill="#3b6788" stroke="#3b6788"/><polygon points="43,12.53 65,18.03 65,37.03 43,31.53" fill="#214969" stroke="#214969"/><polygon points="65,18.03 187,-21.01 187,-2.01 65,37.03" fill="#102c48" stroke="#102c48"/></g>
+<text transform="translate(44,26.78) skewY(14)" font-family="Arial,sans-serif" font-size="11" textLength="20" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="white">BL2</text>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="75,20.53 97,26.03 219,-13.01 197,-18.51" fill="#3b6788" stroke="#3b6788"/><polygon points="75,20.53 97,26.03 97,45.03 75,39.53" fill="#214969" stroke="#214969"/><polygon points="97,26.03 219,-13.01 219,5.99 97,45.03" fill="#102c48" stroke="#102c48"/></g>
+<text transform="translate(76,34.78) skewY(14)" font-family="Arial,sans-serif" font-size="11" textLength="20" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="white">BL3</text>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="107,28.53 129,34.03 251,-5.01 229,-10.51" fill="#3b6788" stroke="#3b6788"/><polygon points="107,28.53 129,34.03 129,53.03 107,47.53" fill="#214969" stroke="#214969"/><polygon points="129,34.03 251,-5.01 251,13.99 129,53.03" fill="#102c48" stroke="#102c48"/></g>
+<text transform="translate(108,42.78) skewY(14)" font-family="Arial,sans-serif" font-size="11" textLength="20" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="white">BL4</text>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="139,36.53 161,42.03 283,2.99 261,-2.51" fill="#3b6788" stroke="#3b6788"/><polygon points="139,36.53 161,42.03 161,61.03 139,55.53" fill="#214969" stroke="#214969"/><polygon points="161,42.03 283,2.99 283,21.99 161,61.03" fill="#102c48" stroke="#102c48"/></g>
+<text transform="translate(140,50.78) skewY(14)" font-family="Arial,sans-serif" font-size="11" textLength="20" lengthAdjust="spacingAndGlyphs" font-weight="bold" fill="white">BL5</text>
+<g transform="translate(411,61.11)"><path fill="url(#tap)" d="M-9 0v251a9 3 0 0 0 18 0V0Z"/><ellipse rx="9" ry="3" fill="#80dbc5"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="266,12.42 415,49.67 431,44.55 282,7.3" fill="#67cfb9" stroke="#67cfb9"/><polygon points="266,12.42 415,49.67 415,66.67 266,29.42" fill="#258579" stroke="#258579"/><polygon points="415,49.67 431,44.55 431,61.55 415,66.67" fill="#104f51" stroke="#104f51"/></g>
+<g transform="translate(343,61.21)"><path fill="url(#tap)" d="M-9 0v196a9 3 0 0 0 18 0V0Z"/><ellipse rx="9" ry="3" fill="#80dbc5"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="236,22.02 347,49.77 363,44.65 252,16.9" fill="#67cfb9" stroke="#67cfb9"/><polygon points="236,22.02 347,49.77 347,66.77 236,39.02" fill="#258579" stroke="#258579"/><polygon points="347,49.77 363,44.65 363,61.65 347,66.77" fill="#104f51" stroke="#104f51"/></g>
+<g transform="translate(275,61.31)"><path fill="url(#tap)" d="M-9 0v141a9 3 0 0 0 18 0V0Z"/><ellipse rx="9" ry="3" fill="#80dbc5"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="206,31.62 279,49.87 295,44.75 222,26.5" fill="#67cfb9" stroke="#67cfb9"/><polygon points="206,31.62 279,49.87 279,66.87 206,48.62" fill="#258579" stroke="#258579"/><polygon points="279,49.87 295,44.75 295,61.75 279,66.87" fill="#104f51" stroke="#104f51"/></g>
+<g transform="translate(207,61.41)"><path fill="url(#tap)" d="M-9 0v86a9 3 0 0 0 18 0V0Z"/><ellipse rx="9" ry="3" fill="#80dbc5"/></g>
+<g stroke-linejoin="round" stroke-width=".7"><polygon points="176,41.22 211,49.97 227,44.85 192,36.1" fill="#67cfb9" stroke="#67cfb9"/><polygon points="176,41.22 211,49.97 211,66.97 176,58.22" fill="#258579" stroke="#258579"/><polygon points="211,49.97 227,44.85 227,61.85 211,66.97" fill="#104f51" stroke="#104f51"/></g>
+</svg>
